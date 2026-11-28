@@ -1,0 +1,12 @@
+{
+  "name": "crish-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "hono": "^4.10.0" }
+}
+
+
+
+
+
